@@ -63,7 +63,7 @@
                     <button class="chip" data-filter="recent" aria-pressed="false">Recently Added</button>
                 </div>
                 <div class="search-box">
-                    <input type="search" id="librarySearch" class="input" placeholder="Search library..."
+                    <input type="search" id="librarySearch" class="input" aria-label="Search library" placeholder="Search library..."
                         autocomplete="off">
                 </div>
                 <button class="btn btn-primary" id="scanLibrary">
@@ -84,10 +84,10 @@
     </main>
 
     <!-- Video Player Modal -->
-    <div id="playerModal" class="player-overlay" hidden>
+    <div id="playerModal" class="player-overlay" role="dialog" aria-labelledby="playerTitle" hidden>
         <div class="player-container">
             <div class="player-header">
-                <button class="player-close" id="playerClose">&times;</button>
+                <button class="player-close" id="playerClose" aria-label="Close media player">&times;</button>
                 <div class="player-title" id="playerTitle">Now Playing</div>
             </div>
             <video id="videoPlayer" controls autoplay>

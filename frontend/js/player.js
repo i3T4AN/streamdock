@@ -196,7 +196,7 @@ const Player = {
             <div class="detail-view">
                 <!-- Back Button Header -->
                 <div class="detail-header">
-                    <button class="detail-back-btn" id="detailBackBtn">
+                    <button class="detail-back-btn" id="detailBackBtn" aria-label="Back to library">
                         <span>←</span> Back
                     </button>
                 </div>
@@ -205,7 +205,7 @@ const Player = {
                 <div class="detail-metadata">
                     <div class="detail-backdrop" style="background-image: url('${details.backdrop_url || ''}')"></div>
                     <div class="detail-content">
-                        <h1 class="detail-title">${details.title}</h1>
+                        <h1 class="detail-title" id="playerTitle">${details.title}</h1>
                         ${subtitle ? `<p class="detail-subtitle">${subtitle}</p>` : ''}
                         
                         <div class="detail-meta">
