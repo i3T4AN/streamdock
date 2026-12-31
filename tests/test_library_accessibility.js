@@ -1,3 +1,8 @@
+// i3T4AN (Ethan Blair)
+// Project: streamdock
+// File: tests/test_library_accessibility.js
+// First tracked: 2026-12-31
+
 // Offline accessibility regression checks. Run: node tests/test_library_accessibility.js
 const assert = require('node:assert/strict');
 const fs = require('node:fs');

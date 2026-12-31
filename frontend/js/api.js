@@ -5,6 +5,7 @@
  * File:         API client for backend communication
  * =======================================================================
  */
+// First tracked: 2025-12-17
 
 const API = {
     baseUrl: '/api',

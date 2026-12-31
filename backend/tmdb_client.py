@@ -2,6 +2,7 @@
 # i3T4AN (Ethan Blair) - StreamDock
 # Project:      StreamDock
 # File:         TMDB API client for metadata and posters
+# First tracked: 2025-12-17
 #===============================================================
 
 import os

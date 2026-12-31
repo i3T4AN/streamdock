@@ -5,6 +5,7 @@
  * File:         Video player with Netflix-style detail view
  * =======================================================================
  */
+// First tracked: 2025-12-17
 
 const Player = {
     modal: null,
@@ -72,10 +73,8 @@ const Player = {
             const details = await API.get(`/library/${mediaId}/details`);
             this.currentDetails = details;
 
-            // Render the detail view
             this.renderDetailView(details, episodeId);
 
-            // Show modal
             this.modal.hidden = false;
             this.modal.classList.add('open');
 
@@ -293,15 +292,12 @@ const Player = {
         // Bind video events
         this.video.addEventListener('timeupdate', () => this.saveProgress());
 
-        // Load progress
         this.loadProgress();
 
-        // Start video
         this.video.play().catch(() => {
             // Autoplay blocked, user will click play
         });
 
-        // Start progress saving
         this.startProgressInterval();
     },
 
@@ -311,7 +307,6 @@ const Player = {
         // Save current progress before switching
         this.saveProgress();
 
-        // Update current episode ID
         this.currentEpisodeId = episodeId;
 
         // Update video source
@@ -319,7 +314,6 @@ const Player = {
         source.src = `/api/stream/${mediaId}/episode/${episodeId}`;
         this.video.load();
 
-        // Load progress for the new episode
         this.loadProgress();
 
         this.video.play().catch(() => { });
@@ -475,7 +469,6 @@ const Player = {
     },
 };
 
-// Initialize on DOM ready
 document.addEventListener('DOMContentLoaded', () => {
     Player.init();
 });

@@ -1,6 +1,7 @@
 # i3T4AN (Ethan Blair) - StreamDock
 # Project:      StreamDock
 # File:         Video streaming with range request support
+# First tracked: 2025-12-17
 
 import os
 import re

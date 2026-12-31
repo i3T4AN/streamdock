@@ -2,6 +2,7 @@
 # i3T4AN (Ethan Blair) - StreamDock
 # Project:      StreamDock
 # File:         Watch progress and settings API routes
+# First tracked: 2025-12-17
 #===============================================================
 
 from typing import Optional, Dict, Any

@@ -1,6 +1,7 @@
 # i3T4AN (Ethan Blair) - StreamDock
 # Project:      StreamDock
 # File:         Background scheduler for periodic tasks
+# First tracked: 2025-12-17
 
 import asyncio
 from datetime import datetime, timedelta

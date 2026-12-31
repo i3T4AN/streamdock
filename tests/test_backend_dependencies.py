@@ -1,3 +1,8 @@
+# i3T4AN (Ethan Blair)
+# Project: streamdock
+# File: tests/test_backend_dependencies.py
+# First tracked: 2026-12-31
+
 """Offline general dependency smoke tests (no running server or database)."""
 
 import tempfile

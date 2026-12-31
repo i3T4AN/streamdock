@@ -4,6 +4,7 @@
 # Project:      StreamDock
 # File:         First-run setup script
 # Run this ONCE before `docker-compose up` on a fresh install.
+# First tracked: 2025-12-17
 #===============================================
 
 set -e

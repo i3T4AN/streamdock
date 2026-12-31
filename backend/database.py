@@ -1,6 +1,7 @@
 # i3T4AN (Ethan Blair) - StreamDock
 # Project:      StreamDock
 # File:         Database connection and session management
+# First tracked: 2025-12-17
 
 import os
 from sqlalchemy.ext.asyncio import create_async_engine, AsyncSession, async_sessionmaker
@@ -8,7 +9,6 @@ from sqlalchemy.orm import DeclarativeBase
 from sqlalchemy import MetaData
 from dotenv import load_dotenv
 
-# Load environment variables
 load_dotenv()
 
 # Database configuration from environment
@@ -18,7 +18,6 @@ POSTGRES_HOST = os.getenv("POSTGRES_HOST", "localhost")
 POSTGRES_PORT = os.getenv("POSTGRES_PORT", "5432")
 POSTGRES_DB = os.getenv("POSTGRES_DB", "streamdock")
 
-# Build database URL
 DATABASE_URL = f"postgresql+asyncpg://{POSTGRES_USER}:{POSTGRES_PASSWORD}@{POSTGRES_HOST}:{POSTGRES_PORT}/{POSTGRES_DB}"
 
 # Naming convention for constraints (helps with migrations)

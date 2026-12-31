@@ -1,6 +1,7 @@
 # i3T4AN (Ethan Blair) - StreamDock
 # Project:      StreamDock
 # File:         Streaming API routes
+# First tracked: 2025-12-17
 
 from pathlib import Path
 from fastapi import APIRouter, HTTPException, Request, Depends

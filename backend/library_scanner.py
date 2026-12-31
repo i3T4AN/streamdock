@@ -1,6 +1,7 @@
 # i3T4AN (Ethan Blair) - StreamDock
 # Project:      StreamDock
 # File:         Library scanner for auto-importing downloads
+# First tracked: 2025-12-17
 
 import os
 import re

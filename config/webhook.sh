@@ -1,4 +1,9 @@
 #!/bin/sh
+# i3T4AN (Ethan Blair)
+# Project: streamdock
+# File: config/webhook.sh
+# First tracked: 2025-12-17
+
 # StreamDock Webhook Wrapper
 # $1 = Name (%N)
 # $2 = Hash (%I)

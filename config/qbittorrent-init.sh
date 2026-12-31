@@ -6,6 +6,7 @@
 # =======================================================================
 # This script runs inside the container on every start.
 # It copies the default config ONLY if one doesn't exist yet.
+# First tracked: 2025-12-17
 
 CONFIG_FILE="/config/qBittorrent/qBittorrent.conf"
 DEFAULT_CONFIG="/defaults/qBittorrent.conf"

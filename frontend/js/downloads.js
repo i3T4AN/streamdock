@@ -5,6 +5,7 @@
  * File:         Downloads page functionality
  * =======================================================================
  */
+// First tracked: 2025-12-17
 
 class DownloadManager {
     constructor() {
@@ -332,7 +333,6 @@ class DownloadManager {
     }
 }
 
-// Initialize on DOM ready
 let downloads;
 document.addEventListener('DOMContentLoaded', () => {
     downloads = new DownloadManager();

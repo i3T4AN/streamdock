@@ -1,4 +1,9 @@
 #!/bin/bash
+# i3T4AN (Ethan Blair)
+# Project: streamdock
+# File: start.sh
+# First tracked: 2025-12-17
+
 # StreamDock Linux/macOS Startup Script
 
 echo "StreamDock Launcher"

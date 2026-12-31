@@ -2,6 +2,7 @@
 # i3T4AN (Ethan Blair) - StreamDock
 # Project:      StreamDock
 # File:         Main application entry point (FastAPI)
+# First tracked: 2025-12-17
 #===============================================================
 
 import os
@@ -14,11 +15,9 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse, JSONResponse
 from dotenv import load_dotenv
 
-# Database imports
 from database import init_db, close_db, engine
 import models  # Import models to register them with SQLAlchemy
 
-# Load environment variables
 load_dotenv()
 
 
@@ -43,7 +42,6 @@ async def lifespan(app: FastAPI):
     await close_db()
 
 
-# Create FastAPI app
 app = FastAPI(
     title="StreamDock",
     description="Self-hosted media streaming platform",

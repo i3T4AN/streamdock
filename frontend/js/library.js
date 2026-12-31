@@ -5,6 +5,7 @@
  * File:         Library page functionality
  * =======================================================================
  */
+// First tracked: 2025-12-17
 
 const Library = {
     mediaItems: [],
@@ -217,7 +218,6 @@ const Library = {
     },
 };
 
-// Initialize on DOM ready
 document.addEventListener('DOMContentLoaded', () => {
     Library.init();
 });

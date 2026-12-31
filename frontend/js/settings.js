@@ -5,6 +5,7 @@
  * File:         Settings page functionality
  * =======================================================================
  */
+// First tracked: 2025-12-17
 
 const Settings = {
     currentSettings: {},
@@ -169,7 +170,6 @@ const Settings = {
     },
 };
 
-// Initialize on DOM ready
 document.addEventListener('DOMContentLoaded', () => {
     Settings.init();
 });

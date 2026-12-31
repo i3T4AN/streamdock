@@ -1,3 +1,8 @@
+# i3T4AN (Ethan Blair)
+# Project: streamdock
+# File: setup.ps1
+# First tracked: 2025-12-17
+
 # StreamDock Setup Script for Windows
 # Replicates functionality of setup.sh
 
